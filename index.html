@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Trade Commerce LLC | Premium Spice Export &amp; Import</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&amp;family=Merriweather:wght@400;700&amp;display=swap');
+        
+        :root {
+            --saffron: #D35400;
+            --olive: #6B8E23;
+        }
+        
+        body {
+            font-family: 'Merriweather', serif;
+        }
+        
+        .heading-font {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+        }
+
+        .nav-active {
+            color: #D35400;
+            font-weight: 600;
+        }
+
+        .spice-gradient {
+            background: linear-gradient(135deg, #D35400, #6B8E23);
+        }
+
+        .section-header {
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+            font-weight: 700;
+            color: #1F2937;
+        }
+
+        .product-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .nav-link {
+            transition: all 0.2s ease;
+        }
+        
+        .nav-link:hover {
+            color: #D35400;
+        }
+
+        .process-step {
+            transition: all 0.3s ease;
+        }
+
+        .metric-number {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        .spice-bg {
+            background-image: url('https://picsum.photos/id/1018/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .modal {
+            animation: fadeInScale 0.3s ease forwards;
+        }
+
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .spice-filter-active {
+            background-color: #D35400;
+            color: white;
+        }
+
+        .world-map {
+            background-image: url('https://picsum.photos/id/1015/1200/600');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-[#F5F5DC] text-gray-800">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="px-6 py-4 flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-11 h-11 bg-[#D35400] rounded-xl flex items-center justify-center">
+                        <i class="fa-solid fa-globe text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="heading-font text-2xl font-bold tracking-tighter">Global Trade</span>
+                        <span class="heading-font text-xl text-[#6B8E23]">Commerce</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-x-8 text-sm">
+                    <a href="#home" class="nav-link font-medium">Home</a>
+                    <a href="#about" class="nav-link font-medium">About</a>
+                    <a href="#products" class="nav-link font-medium">Products</a>
+                    <a href="#process" class="nav-link font-medium">Process</a>
+                    <a href="#quality" class="nav-link font-medium">Quality</a>
+                    <a href="#global" class="nav-link font-medium">Global Reach</a>
+                    <a href="#contact" class="nav-link font-medium">Contact</a>
+                </div>
+                
+                <div class="flex items-center gap-x-3">
+                    <!-- Language Toggle -->
+                    <div class="flex items-center bg-white border rounded-full p-1 text-sm">
+                        <button onclick="switchLanguage('en')" class="px-3 py-1 rounded-full text-xs font-medium lang-btn active" id="lang-en">EN</button>
+                        <button onclick="switchLanguage('hi')" class="px-3 py-1 rounded-full text-xs font-medium lang-btn" id="lang-hi">हिं</button>
+                        <button onclick="switchLanguage('es')" class="px-3 py-1 rounded-full text-xs font-medium lang-btn" id="lang-es">ES</button>
+                    </div>
+                    
+                    <!-- Quote Cart -->
+                    <button onclick="showQuoteCart()" 
+                            class="flex items-center gap-x-2 bg-white border px-4 py-2 rounded-2xl hover:bg-gray-50 transition-colors">
+                        <i class="fa-solid fa-file-invoice text-[#D35400]"></i>
+                        <span class="text-sm font-medium">Quote</span>
+                        <div id="cart-count" 
+                             class="bg-[#D35400] text-white text-xs font-bold w-5 h-5 flex items-center justify-center rounded-full">0</div>
+                    </button>
+                    
+                    <!-- Mobile Menu -->
+                    <button class="md:hidden w-10 h-10 flex items-center justify-center text-gray-700" onclick="toggleMobileMenu()">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero / Home -->
+    <section id="home" class="max-w-screen-xl mx-auto">
+        <div class="spice-bg h-[640px] flex items-center relative rounded-b-3xl overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
+            
+            <div class="max-w-xl px-8 relative z-10">
+                <div class="inline-flex items-center gap-x-2 bg-white/90 px-4 py-1.5 rounded-3xl mb-6">
+                    <div class="w-2.5 h-2.5 bg-[#D35400] rounded-full animate-pulse"></div>
+                    <span class="text-sm font-semibold text-gray-800">Serving 30+ countries</span>
+                </div>
+                
+                <h1 class="text-white text-6xl leading-none tracking-tighter heading-font font-bold">
+                    From Farm<br>to Factory.
+                </h1>
+                <p class="text-white text-xl mt-4 max-w-md opacity-90">
+                    Premium spices sourced directly from origin, delivered with uncompromising quality.
+                </p>
+                
+                <div class="flex items-center gap-x-4 mt-8">
+                    <button onclick="document.getElementById('products').scrollIntoView({ behavior: 'smooth' })" 
+                            class="px-8 py-3.5 bg-white text-gray-900 font-semibold rounded-2xl hover:bg-gray-100 transition-colors shadow-lg">
+                        View Catalog
+                    </button>
+                    <button onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })" 
+                            class="px-8 py-3.5 border border-white/70 text-white font-semibold rounded-2xl hover:bg-white/10 transition-colors">
+                        Request Quote
+                    </button>
+                </div>
+                
+                <div class="flex items-center gap-x-6 mt-10">
+                    <div class="flex -space-x-2">
+                        <div class="w-8 h-8 bg-white rounded-full ring-2 ring-white overflow-hidden"><img src="https://picsum.photos/id/1005/32/32" class="w-full h-full object-cover"></div>
+                        <div class="w-8 h-8 bg-white rounded-full ring-2 ring-white overflow-hidden"><img src="https://picsum.photos/id/1011/32/32" class="w-full h-full object-cover"></div>
+                        <div class="w-8 h-8 bg-white rounded-full ring-2 ring-white overflow-hidden"><img src="https://picsum.photos/id/201/32/32" class="w-full h-full object-cover"></div>
+                    </div>
+                    <span class="text-white/90 text-sm">Trusted by 180+ importers</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trust Badges -->
+        <div class="max-w-screen-xl mx-auto px-6 -mt-5 relative z-20">
+            <div class="bg-white rounded-3xl shadow px-8 py-5 flex flex-wrap justify-center items-center gap-x-10 gap-y-3">
+                <div class="flex items-center gap-x-2 text-sm"><i class="fa-solid fa-check-double text-[#6B8E23]"></i> <span class="font-medium">ISO 22000</span></div>
+                <div class="flex items-center gap-x-2 text-sm"><i class="fa-solid fa-check-double text-[#6B8E23]"></i> <span class="font-medium">HACCP</span></div>
+                <div class="flex items-center gap-x-2 text-sm"><i class="fa-solid fa-check-double text-[#6B8E23]"></i> <span class="font-medium">USDA Organic</span></div>
+                <div class="flex items-center gap-x-2 text-sm"><i class="fa-solid fa-check-double text-[#6B8E23]"></i> <span class="font-medium">FDA Registered</span></div>
+                <div class="flex items-center gap-x-2 text-sm"><i class="fa-solid fa-check-double text-[#6B8E23]"></i> <span class="font-medium">FSSAI</span></div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Us -->
+    <section id="about" class="max-w-screen-xl mx-auto px-6 pt-20">
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+            <div class="md:col-span-7">
+                <div class="uppercase tracking-[2px] text-xs font-semibold text-[#D35400]">EST. 2020</div>
+                <h2 class="section-header mt-1">A legacy of spice excellence.</h2>
+                
+                <div class="mt-6 text-[15px] leading-relaxed max-w-lg text-gray-700">
+                    Founded in 2020 by a third-generation spice trader, Global Trade Commerce LLC combines 
+                    traditional sourcing expertise with modern quality-control systems to serve importers 
+                    and exporters across 30+ countries.
+                </div>
+                
+                <div class="flex items-center gap-8 mt-8">
+                    <div>
+                        <div class="metric-number text-4xl font-bold text-[#D35400]">30+</div>
+                        <div class="text-xs uppercase tracking-wider mt-1">Countries</div>
+                    </div>
+                    <div>
+                        <div class="metric-number text-4xl font-bold text-[#D35400]">180+</div>
+                        <div class="text-xs uppercase tracking-wider mt-1">Clients</div>
+                    </div>
+                    <div>
+                        <div class="metric-number text-4xl font-bold text-[#D35400]">12k</div>
+                        <div class="text-xs uppercase tracking-wider mt-1">MT Shipped</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-5 bg-white p-1 rounded-3xl shadow-sm">
+                <img src="https://picsum.photos/id/1006/700/520" class="rounded-3xl w-full" alt="Spice processing facility">
+            </div>
+        </div>
+    </section>
+    
+    <!-- Products Catalog -->
+    <section id="products" class="max-w-screen-xl mx-auto px-6 pt-20">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
+            <div>
+                <h2 class="section-header">Premium Spice Catalog</h2>
+                <p class="text-gray-600 mt-1">Sourced directly from origin farms</p>
+            </div>
+            
+            <!-- Filters -->
+            <div class="flex flex-wrap gap-2 mt-4 md:mt-0">
+                <button onclick="filterProducts('all')" class="filter-btn px-4 py-1.5 text-sm rounded-2xl border bg-white active-filter" data-filter="all">All</button>
+                <button onclick="filterProducts('seed')" class="filter-btn px-4 py-1.5 text-sm rounded-2xl border bg-white" data-filter="seed">Seeds</button>
+                <button onclick="filterProducts('root')" class="filter-btn px-4 py-1.5 text-sm rounded-2xl border bg-white" data-filter="root">Roots</button>
+                <button onclick="filterProducts('bark')" class="filter-btn px-4 py-1.5 text-sm rounded-2xl border bg-white" data-filter="bark">Bark</button>
+                <button onclick="filterProducts('organic')" class="filter-btn px-4 py-1.5 text-sm rounded-2xl border bg-white" data-filter="organic">Organic</button>
+            </div>
+        </div>
+        
+        <!-- Products Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="products-grid">
+            <!-- Populated via JavaScript -->
+        </div>
+    </section>
+    
+    <!-- Export-Import Process -->
+    <section id="process" class="max-w-screen-xl mx-auto px-6 pt-20">
+        <div class="text-center mb-10">
+            <h2 class="section-header">Our Export-Import Process</h2>
+            <p class="text-gray-600 mt-2">Transparent, compliant, and efficient at every step</p>
+        </div>
+        
+        <div class="grid md:grid-cols-6 gap-4">
+            <div class="process-step bg-white p-5 rounded-3xl border">
+                <div class="w-9 h-9 flex items-center justify-center bg-[#F5F5DC] text-[#D35400] rounded-2xl"><i class="fa-solid fa-seedling"></i></div>
+                <div class="font-semibold mt-5">1. Sourcing</div>
+                <div class="text-xs mt-1 text-gray-600">Direct from verified farms in India, Vietnam &amp; Madagascar</div>
+            </div>
+            <div class="process-step bg-white p-5 rounded-3xl border">
+                <div class="w-9 h-9 flex items-center justify-center bg-[#F5F5DC] text-[#D35400] rounded-2xl"><i class="fa-solid fa-flask"></i></div>
+                <div class="font-semibold mt-5">2. Quality Testing</div>
+                <div class="text-xs mt-1 text-gray-600">Lab testing for purity, moisture &amp; contaminants</div>
+            </div>
+            <div class="process-step bg-white p-5 rounded-3xl border">
+                <div class="w-9 h-9 flex items-center justify-center bg-[#F5F5DC] text-[#D35400] rounded-2xl"><i class="fa-solid fa-box"></i></div>
+                <div class="font-semibold mt-5">3. Packaging</div>
+                <div class="text-xs mt-1 text-gray-600">Food-grade moisture-proof packaging</div>
+            </div>
+            <div class="process-step bg-white p-5 rounded-3xl border">
+                <div class="w-9 h-9 flex items-center justify-center bg-[#F5F5DC] text-[#D35400] rounded-2xl"><i class="fa-solid fa-file-contract"></i></div>
+                <div class="font-semibold mt-5">4. Documentation</div>
+                <div class="text-xs mt-1 text-gray-600">Phytosanitary, COA, fumigation certificates</div>
+            </div>
+            <div class="process-step bg-white p-5 rounded-3xl border">
+                <div class="w-9 h-9 flex items-center justify-center bg-[#F5F5DC] text-[#D35400] rounded-2xl"><i class="fa-solid fa-ship"></i></div>
+                <div class="font-semibold mt-5">5. Shipping</div>
+                <div class="text-xs mt-1 text-gray-600">Sea &amp; air freight with temperature control</div>
+            </div>
+            <div class="process-step bg-white p-5 rounded-3xl border">
+                <div class="w-9 h-9 flex items-center justify-center bg-[#F5F5DC] text-[#D35400] rounded-2xl"><i class="fa-solid fa-check-circle"></i></div>
+                <div class="font-semibold mt-5">6. Delivery</div>
+                <div class="text-xs mt-1 text-gray-600">Last-mile delivery with tracking</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Quality &amp; Compliance -->
+    <section id="quality" class="max-w-screen-xl mx-auto px-6 pt-20">
+        <div class="bg-white rounded-3xl p-9">
+            <div class="grid md:grid-cols-12 gap-8">
+                <div class="md:col-span-5">
+                    <h2 class="section-header">Quality &amp; Compliance</h2>
+                    <p class="mt-3 text-gray-700">We maintain rigorous standards across every batch.</p>
+                    
+                    <div class="mt-8">
+                        <button onclick="showDocumentLibrary()" 
+                                class="flex items-center gap-x-2 px-5 py-3 bg-[#D35400] text-white text-sm font-semibold rounded-2xl">
+                            <i class="fa-solid fa-download mr-2"></i> 
+                            Access Document Library
+                        </button>
+                    </div>
+                </div>
+                <div class="md:col-span-7">
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="border p-4 rounded-2xl"><div class="font-semibold">ISO 22000:2018</div><div class="text-xs text-gray-500">Food safety management</div></div>
+                        <div class="border p-4 rounded-2xl"><div class="font-semibold">USDA Organic</div><div class="text-xs text-gray-500">Certified organic products</div></div>
+                        <div class="border p-4 rounded-2xl"><div class="font-semibold">HACCP</div><div class="text-xs text-gray-500">Hazard analysis certified</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Global Reach -->
+    <section id="global" class="max-w-screen-xl mx-auto px-6 pt-20 pb-10">
+        <div class="mb-8">
+            <h2 class="section-header">Global Reach</h2>
+            <p class="text-gray-600">Sourcing regions and key destination markets</p>
+        </div>
+        
+        <div class="world-map h-[300px] rounded-3xl relative overflow-hidden shadow-inner flex items-center justify-center">
+            <div class="absolute inset-0 bg-black/30"></div>
+            
+            <div class="relative z-10 px-8 grid grid-cols-3 md:grid-cols-5 gap-4 w-full max-w-3xl text-center text-white">
+                <div class="bg-white/20 backdrop-blur-md px-4 py-3 rounded-2xl">
+                    <div class="font-bold">India</div>
+                    <div class="text-xs">Cumin • Turmeric</div>
+                </div>
+                <div class="bg-white/20 backdrop-blur-md px-4 py-3 rounded-2xl">
+                    <div class="font-bold">Vietnam</div>
+                    <div class="text-xs">Black Pepper</div>
+                </div>
+                <div class="bg-white/20 backdrop-blur-md px-4 py-3 rounded-2xl">
+                    <div class="font-bold">Madagascar</div>
+                    <div class="text-xs">Vanilla • Cloves</div>
+                </div>
+                <div class="bg-white/20 backdrop-blur-md px-4 py-3 rounded-2xl">
+                    <div class="font-bold">EU Ports</div>
+                    <div class="text-xs">Rotterdam • Hamburg</div>
+                </div>
+                <div class="bg-white/20 backdrop-blur-md px-4 py-3 rounded-2xl">
+                    <div class="font-bold">USA</div>
+                    <div class="text-xs">New York • LA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Case Studies -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-10">
+        <div class="mb-8">
+            <h2 class="section-header">Case Studies</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-3xl border">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <span class="text-xs px-3 py-1 bg-green-100 text-green-700 rounded-full">EU Retail</span>
+                    </div>
+                    <div class="text-xs font-medium">2024</div>
+                </div>
+                <div class="font-semibold mt-4">20 MT Organic Turmeric</div>
+                <div class="text-sm text-gray-600 mt-1">Delivered to major EU retailer with 98% on-time delivery rate.</div>
+                <div class="text-xs mt-4 pt-4 border-t flex gap-x-2">
+                    <div><span class="font-semibold">98%</span> <span class="text-xs">on-time</span></div>
+                </div>
+            </div>
+            
+            <div class="bg-white p-6 rounded-3xl border">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <span class="text-xs px-3 py-1 bg-amber-100 text-amber-700 rounded-full">US Distributor</span>
+                    </div>
+                    <div class="text-xs font-medium">2023</div>
+                </div>
+                <div class="font-semibold mt-4">45 MT Black Pepper</div>
+                <div class="text-sm text-gray-600 mt-1">Consistent quarterly supply for 3 years to top US spice distributor.</div>
+                <div class="text-xs mt-4 pt-4 border-t flex gap-x-2">
+                    <div><span class="font-semibold">4.9/5</span> <span class="text-xs">rating</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact -->
+    <section id="contact" class="max-w-screen-xl mx-auto px-6 pt-20 pb-16">
+        <div class="bg-white rounded-3xl p-10">
+            <div class="grid md:grid-cols-2 gap-10">
+                <div>
+                    <h2 class="text-3xl heading-font font-bold">Let's start a conversation.</h2>
+                    <p class="mt-3 text-gray-700">Ready to source premium spices? Our team responds within 24 hours.</p>
+                    
+                    <div class="mt-8">
+                        <div class="flex items-center gap-x-4">
+                            <i class="fa-brands fa-whatsapp text-3xl text-[#6B8E23]"></i>
+                            <div>
+                                <div class="text-sm">WhatsApp / Phone</div>
+                                <div class="font-semibold">+1 (312) 555-0182</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form onsubmit="submitContactForm(event)" class="space-y-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-xs font-semibold">Full Name</label>
+                            <input type="text" class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm" required>
+                        </div>
+                        <div>
+                            <label class="text-xs font-semibold">Company</label>
+                            <input type="text" class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm" required>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-xs font-semibold">Email Address</label>
+                            <input type="email" class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm" required>
+                        </div>
+                        <div>
+                            <label class="text-xs font-semibold">Phone</label>
+                            <input type="tel" class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm" required>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="text-xs font-semibold">Inquiry Type</label>
+                        <select class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm">
+                            <option>Request Quote</option>
+                            <option>Become a Supplier</option>
+                            <option>Government Tender</option>
+                            <option>Partnership Inquiry</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" 
+                            class="w-full bg-[#D35400] hover:bg-[#B94C00] transition-colors text-white py-3.5 font-semibold rounded-2xl">
+                        Submit Inquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="bg-white border-t">
+        <div class="max-w-screen-xl mx-auto px-6 py-6 text-xs text-gray-500 flex justify-between items-center">
+            <div>© 2025 Global Trade Commerce LLC. All rights reserved.</div>
+            <div class="flex gap-x-5">
+                <div>Privacy</div>
+                <div>Terms</div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Quote Cart Modal -->
+    <div id="quote-modal" onclick="if (event.target.id === 'quote-modal') hideQuoteCart()" class="hidden fixed inset-0 bg-black/40 z-[100] flex items-end md:items-center justify-center">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white w-full md:w-[440px] md:rounded-3xl md:m-4 rounded-t-3xl p-6">
+            <div class="flex justify-between items-center mb-5">
+                <div class="font-bold text-xl">Quote Request Cart</div>
+                <button onclick="hideQuoteCart()" class="text-gray-400 hover:text-gray-700"><i class="fa-solid fa-times text-xl"></i></button>
+            </div>
+            
+            <div id="cart-items" class="max-h-[260px] overflow-auto text-sm">
+                <!-- Populated by JS -->
+            </div>
+            
+            <div class="pt-4 mt-4 border-t">
+                <button onclick="submitQuoteRequest()" 
+                        class="w-full py-3.5 bg-[#D35400] text-white font-semibold rounded-2xl text-sm">
+                    Submit RFQ
+                </button>
+                <div class="text-center text-xs text-gray-500 mt-3">We'll respond within 24 hours</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Tailwind script
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--accent', '#D35400');
+        }
+        
+        // Products Data
+        let products = [
+            {
+                id: 1,
+                name: "Organic Cumin Seeds",
+                type: "seed",
+                origin: "Rajasthan, India",
+                moq: "500 kg",
+                shelf: "24 months",
+                packaging: "25kg PP bags",
+                organic: true,
+                price: "$6.80/kg",
+                img: "https://picsum.photos/id/292/300/220"
+            },
+            {
+                id: 2,
+                name: "Turmeric Powder",
+                type: "root",
+                origin: "Tamil Nadu, India",
+                moq: "300 kg",
+                shelf: "18 months",
+                packaging: "25kg kraft bags",
+                organic: true,
+                price: "$4.25/kg",
+                img: "https://picsum.photos/id/312/300/220"
+            },
+            {
+                id: 3,
+                name: "Black Peppercorns",
+                type: "seed",
+                origin: "Vietnam",
+                moq: "500 kg",
+                shelf: "24 months",
+                packaging: "25kg jute bags",
+                organic: false,
+                price: "$9.40/kg",
+                img: "https://picsum.photos/id/201/300/220"
+            },
+            {
+                id: 4,
+                name: "Cinnamon Sticks",
+                type: "bark",
+                origin: "Sri Lanka",
+                moq: "200 kg",
+                shelf: "36 months",
+                packaging: "10kg boxes",
+                organic: true,
+                price: "$11.75/kg",
+                img: "https://picsum.photos/id/106/300/220"
+            },
+            {
+                id: 5,
+                name: "Cardamom Pods",
+                type: "seed",
+                origin: "Kerala, India",
+                moq: "100 kg",
+                shelf: "18 months",
+                packaging: "5kg vacuum packs",
+                organic: true,
+                price: "$28.00/kg",
+                img: "https://picsum.photos/id/160/300/220"
+            },
+            {
+                id: 6,
+                name: "Ginger Root (Dried)",
+                type: "root",
+                origin: "Madagascar",
+                moq: "250 kg",
+                shelf: "24 months",
+                packaging: "25kg PP bags",
+                organic: false,
+                price: "$5.90/kg",
+                img: "https://picsum.photos/id/292/300/220"
+            }
+        ]
+        
+        let quoteCart = []
+        let currentFilter = 'all'
+        let currentLang = 'en'
+        
+        // Render Products
+        function renderProducts(filteredProducts) {
+            const container = document.getElementById('products-grid')
+            container.innerHTML = ''
+            
+            filteredProducts.forEach(product => {
+                const isOrganic = product.organic
+                
+                const cardHTML = `
+                    <div class="product-card bg-white border rounded-3xl overflow-hidden group">
+                        <div class="relative">
+                            <img src="${product.img}" class="w-full h-44 object-cover" alt="${product.name}">
+                            ${isOrganic ? `
+                            <div class="absolute top-3 right-3 px-3 py-1 text-xs font-semibold bg-white rounded-2xl flex items-center gap-x-1 shadow-sm">
+                                <i class="fa-solid fa-leaf text-[#6B8E23]"></i>
+                                <span class="text-xs">Organic</span>
+                            </div>` : ''}
+                        </div>
+                        
+                        <div class="px-5 pt-5 pb-6">
+                            <div>
+                                <div class="font-bold text-lg">${product.name}</div>
+                                <div class="text-xs text-gray-500">${product.origin}</div>
+                            </div>
+                            
+                            <div class="mt-4 grid grid-cols-2 gap-y-3 text-xs">
+                                <div>
+                                    <span class="font-medium text-gray-400">MOQ</span><br>
+                                    <span class="font-semibold">${product.moq}</span>
+                                </div>
+                                <div>
+                                    <span class="font-medium text-gray-400">Shelf Life</span><br>
+                                    <span class="font-semibold">${product.shelf}</span>
+                                </div>
+                                <div>
+                                    <span class="font-medium text-gray-400">Packaging</span><br>
+                                    <span class="font-semibold">${product.packaging}</span>
+                                </div>
+                                <div>
+                                    <span class="font-medium text-gray-400">Price</span><br>
+                                    <span class="font-semibold text-[#D35400]">${product.price}</span>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-5 flex items-center gap-x-[7px]">
+                                <button onclick="addToQuote(${product.id})" 
+                                        class="flex-1 text-xs font-semibold py-[9px] bg-[#D35400] text-white rounded-2xl transition hover:bg-[#B94C00]">
+                                    Add to Quote
+                                </button>
+                                <button onclick="downloadSpecSheet(${product.id})" 
+                                        class="flex items-center justify-center px-3 text-xs font-semibold border py-[9px] rounded-2xl hover:bg-gray-50">
+                                    <i class="fa-solid fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `
+                container.innerHTML += cardHTML
+            })
+        }
+        
+        // Filter Products
+        function filterProducts(filterType) {
+            // Update active button styles
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active-filter', 'spice-filter-active')
+                if ((filterType === 'all' && btn.dataset.filter === 'all') || 
+                    btn.dataset.filter === filterType) {
+                    btn.classList.add('active-filter', 'spice-filter-active')
+                }
+            })
+            
+            currentFilter = filterType
+            
+            let filtered = products
+            
+            if (filterType !== 'all') {
+                if (filterType === 'organic') {
+                    filtered = products.filter(p => p.organic)
+                } else {
+                    filtered = products.filter(p => p.type === filterType)
+                }
+            }
+            
+            renderProducts(filtered)
+        }
+        
+        // Add product to quote cart
+        function addToQuote(productId) {
+            const product = products.find(p => p.id === productId)
+            if (!product) return
+            
+            // Check if already in cart
+            const exists = quoteCart.find(item => item.id === productId)
+            if (exists) {
+                alert("This product is already in your quote cart.")
+                return
+            }
+            
+            quoteCart.push(product)
+            updateCartCount()
+            
+            // Show toast
+            const toast = document.createElement('div')
+            toast.className = `fixed bottom-4 right-4 bg-[#D35400] text-white px-5 py-3 rounded-2xl flex items-center shadow-lg`
+            toast.innerHTML = `
+                <span class="text-sm">Added to quote cart</span>
+            `
+            document.body.appendChild(toast)
+            
+            setTimeout(() => {
+                toast.style.transition = 'all 0.3s'
+                toast.style.opacity = '0'
+                setTimeout(() => toast.parentNode.removeChild(toast), 300)
+            }, 1500)
+        }
+        
+        function updateCartCount() {
+            document.getElementById('cart-count').innerHTML = quoteCart.length
+        }
+        
+        function showQuoteCart() {
+            const modal = document.getElementById('quote-modal')
+            const itemsContainer = document.getElementById('cart-items')
+            
+            modal.style.display = 'flex'
+            
+            if (quoteCart.length === 0) {
+                itemsContainer.innerHTML = `<div class="text-center py-7 text-sm text-gray-500">Your quote cart is empty.</div>`
+                return
+            }
+            
+            let html = ''
+            quoteCart.forEach((item, index) => {
+                html += `
+                    <div class="flex justify-between items-center border-b py-3">
+                        <div>
+                            <div class="font-semibold">${item.name}</div>
+                            <div class="text-xs text-gray-500">${item.origin}</div>
+                        </div>
+                        <div class="flex items-center gap-x-3">
+                            <div class="text-right">
+                                <div class="font-semibold text-sm">${item.price}</div>
+                                <div class="text-xs">MOQ: ${item.moq}</div>
+                            </div>
+                            <button onclick="removeFromCart(${index})" class="text-red-400 hover:text-red-600 px-2">
+                                <i class="fa-solid fa-trash text-sm"></i>
+                            </button>
+                        </div>
+                    </div>
+                `
+            })
+            
+            itemsContainer.innerHTML = html
+        }
+        
+        function removeFromCart(index) {
+            quoteCart.splice(index, 1)
+            updateCartCount()
+            showQuoteCart()
+        }
+        
+        function hideQuoteCart() {
+            document.getElementById('quote-modal').style.display = 'none'
+        }
+        
+        function submitQuoteRequest() {
+            if (quoteCart.length === 0) return
+            
+            const modal = document.getElementById('quote-modal')
+            modal.innerHTML = `
+                <div class="bg-white w-full md:w-[440px] md:rounded-3xl md:m-4 rounded-t-3xl p-8 text-center">
+                    <i class="fa-solid fa-check-circle text-[#6B8E23] text-5xl"></i>
+                    <div class="mt-5 font-bold text-xl">Quote Request Submitted!</div>
+                    <p class="mt-2 text-sm text-gray-600">Our team will contact you within 24 hours with a detailed quote.</p>
+                    
+                    <button onclick="finalizeQuote()" class="mt-6 px-7 py-3 text-sm bg-[#D35400] text-white rounded-2xl font-medium">Return to site</button>
+                </div>
+            `
+        }
+        
+        function finalizeQuote() {
+            quoteCart = []
+            updateCartCount()
+            document.getElementById('quote-modal').style.display = 'none'
+        }
+        
+        // Download Spec Sheet simulation
+        function downloadSpecSheet(productId) {
+            const product = products.find(p => p.id === productId)
+            alert(`Downloading spec sheet for ${product.name}...\n\nIn a real site, this would download a PDF.`)
+            
+            // Simulate email verification for document library
+            setTimeout(() => {
+                const verified = confirm("This is a protected document. Would you like to receive it via email?")
+                if (verified) {
+                    alert("Spec sheet sent to your email. Thank you!")
+                }
+            }, 800)
+        }
+        
+        // Document Library
+        function showDocumentLibrary() {
+            const modalHTML = `
+                <div class="fixed inset-0 bg-black/40 z-[110] flex items-center justify-center" onclick="this.remove()">
+                    <div onclick="event.stopImmediatePropagation()" class="bg-white w-full max-w-md mx-4 rounded-3xl p-7">
+                        <div class="font-bold text-xl mb-1">Document Library</div>
+                        <div class="text-xs text-gray-500 mb-6">Requires email verification</div>
+                        
+                        <div class="space-y-2 text-sm">
+                            <div class="flex items-center justify-between border px-4 py-[13px] rounded-2xl">
+                                <div>ISO 22000 Certificate</div>
+                                <button class="text-[#D35400] text-xs font-semibold" onclick="requestDocument(this)">Download</button>
+                            </div>
+                            <div class="flex items-center justify-between border px-4 py-[13px] rounded-2xl">
+                                <div>HACCP Compliance</div>
+                                <button class="text-[#D35400] text-xs font-semibold" onclick="requestDocument(this)">Download</button>
+                            </div>
+                            <div class="flex items-center justify-between border px-4 py-[13px] rounded-2xl">
+                                <div>USDA Organic Certs</div>
+                                <button class="text-[#D35400] text-xs font-semibold" onclick="requestDocument(this)">Download</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `
+            document.body.insertAdjacentHTML('beforeend', modalHTML)
+        }
+        
+        function requestDocument(element) {
+            const originalText = element.innerHTML
+            element.innerHTML = 'Sending...'
+            
+            setTimeout(function() {
+                element.innerHTML = 'Sent to email!'
+                element.style.pointerEvents = 'none'
+                setTimeout(function() {
+                    element.closest('.fixed').remove()
+                }, 1200)
+            }, 1500)
+        }
+        
+        // Contact form
+        function submitContactForm(e) {
+            e.preventDefault()
+            const btn = e.target.querySelector('button')
+            const originalText = btn.innerHTML
+            
+            btn.innerHTML = 'Submitting...'
+            btn.disabled = true
+            
+            setTimeout(() => {
+                btn.innerHTML = 'Thank you!'
+                setTimeout(() => {
+                    e.target.reset()
+                    btn.innerHTML = originalText
+                    btn.disabled = false
+                    
+                    // Show confirmation
+                    const successMsg = document.createElement('div')
+                    successMsg.className = `px-5 py-4 mt-4 bg-green-50 border border-green-200 text-sm text-green-700 rounded-2xl`
+                    successMsg.innerHTML = `Thank you! Our team will contact you shortly.`
+                    e.target.appendChild(successMsg)
+                    
+                    setTimeout(() => {
+                        successMsg.remove()
+                    }, 4000)
+                }, 1400)
+            }, 1800)
+        }
+        
+        // Language switcher
+        function switchLanguage(lang) {
+            currentLang = lang
+            
+            // Update active buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('bg-[#D35400]', 'text-white'))
+            
+            if (lang === 'en') document.getElementById('lang-en').classList.add('bg-[#D35400]', 'text-white')
+            else if (lang === 'hi') document.getElementById('lang-hi').classList.add('bg-[#D35400]', 'text-white')
+            else if (lang === 'es') document.getElementById('lang-es').classList.add('bg-[#D35400]', 'text-white')
+            
+            // Change some content based on language
+            const heroTitle = document.querySelector('#home h1')
+            
+            if (lang === 'en') {
+                heroTitle.innerHTML = `From Farm<br>to Factory.`
+            } else if (lang === 'hi') {
+                heroTitle.innerHTML = `खेत से<br>फैक्ट्री तक।`
+            } else if (lang === 'es') {
+                heroTitle.innerHTML = `De la Granja<br>a la Fábrica.`
+            }
+        }
+        
+        function toggleMobileMenu() {
+            const nav = document.querySelector('nav')
+            alert("Mobile menu would expand here in a production build.")
+        }
+        
+        // Initialize everything
+        function initializeWebsite() {
+            initializeTailwind()
+            
+            // Render all products initially
+            renderProducts(products)
+            
+            // Set initial active filter button
+            const allFilter = document.querySelector('.filter-btn[data-filter="all"]')
+            if (allFilter) allFilter.classList.add('active-filter', 'spice-filter-active')
+            
+            // Initial cart count
+            updateCartCount()
+            
+            // Set initial language active state
+            document.getElementById('lang-en').classList.add('bg-[#D35400]', 'text-white')
+            
+            // Bonus: Random subtle animation on trust badges
+            setTimeout(() => {
+                const badges = document.querySelectorAll('#home .flex.items-center.gap-x-2')
+                badges.forEach((badge, i) => {
+                    setTimeout(() => {
+                        badge.style.transition = 'transform 0.3s'
+                        badge.style.transform = 'translateY(-1px)'
+                        setTimeout(() => {
+                            badge.style.transform = 'translateY(0)'
+                        }, 300)
+                    }, i * 120)
+                })
+            }, 2000)
+            
+            // Keyboard escape for modals
+            document.addEventListener('keydown', function(e) {
+                if (e.key === "Escape") {
+                    const modals = document.querySelectorAll('.fixed.inset-0')
+                    if (modals.length > 0) modals[modals.length - 1].remove()
+                    else document.getElementById('quote-modal').style.display = 'none'
+                }
+            })
+            
+            console.log('%c[Global Trade] Professional B2B Spice Website initialized successfully.', 'color:#999')
+        }
+        
+        // Boot the website
+        window.onload = initializeWebsite
+    </script>
+</body>
+</html>
