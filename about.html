@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Global Trade Commerce LLC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Merriweather:wght@400;700&display=swap');
+        :root { --saffron: #D35400; --olive: #6B8E23; }
+        body { font-family: 'Merriweather', serif; background-color: #F5F5DC; }
+        .heading-font { font-family: 'Montserrat', sans-serif; font-weight: 600; }
+        .nav-link { transition: color 0.2s ease; }
+        .nav-link:hover { color: #D35400; }
+        .nav-active { color: #D35400; font-weight: 600; }
+        .section-header { font-size: 2.25rem; line-height: 2.5rem; font-weight: 700; color: #1F2937; }
+        .metric-number { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+        .value-card { transition: transform 0.3s ease; }
+        .value-card:hover { transform: translateY(-4px); }
+    </style>
+</head>
+<body class="bg-[#F5F5DC] text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="px-6 py-4 flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-x-3">
+                    <div class="w-11 h-11 bg-[#D35400] rounded-xl flex items-center justify-center">
+                        <i class="fa-solid fa-globe text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="heading-font text-2xl font-bold tracking-tighter">Global Trade</span>
+                        <span class="heading-font text-xl text-[#6B8E23]">Commerce</span>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center gap-x-8 text-sm">
+                    <a href="index.html" class="nav-link font-medium">Home</a>
+                    <a href="about.html" class="nav-link nav-active font-medium">About</a>
+                    <a href="index.html#products" class="nav-link font-medium">Products</a>
+                    <a href="index.html#process" class="nav-link font-medium">Process</a>
+                    <a href="index.html#quality" class="nav-link font-medium">Quality</a>
+                    <a href="index.html#global" class="nav-link font-medium">Global Reach</a>
+                    <a href="contact.html" class="nav-link font-medium">Contact</a>
+                </div>
+                <button class="md:hidden w-10 h-10 flex items-center justify-center text-gray-700">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-10">
+        <div class="relative bg-gradient-to-r from-[#D35400] to-[#6B8E23] rounded-3xl overflow-hidden px-10 py-14">
+            <div class="relative z-10 max-w-xl">
+                <div class="inline-flex items-center gap-x-2 bg-white/20 backdrop-blur-sm px-4 py-1.5 rounded-3xl mb-5">
+                    <i class="fa-solid fa-building text-white text-xs"></i>
+                    <span class="text-white text-xs font-semibold">Est. 2020 · Chicago, IL</span>
+                </div>
+                <h1 class="heading-font text-5xl font-bold text-white leading-tight">Our Story</h1>
+                <p class="text-white/90 mt-3 text-lg max-w-md">Three generations of spice trade expertise, redefined for the modern global market.</p>
+            </div>
+            <div class="absolute right-10 top-1/2 -translate-y-1/2 opacity-10 text-white" style="font-size:120px;">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-6">
+        <div class="bg-white rounded-3xl px-8 py-6 shadow-sm">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="metric-number text-4xl text-[#D35400]">30+</div>
+                    <div class="text-xs uppercase tracking-wider mt-1 text-gray-500">Countries served</div>
+                </div>
+                <div>
+                    <div class="metric-number text-4xl text-[#D35400]">180+</div>
+                    <div class="text-xs uppercase tracking-wider mt-1 text-gray-500">Clients worldwide</div>
+                </div>
+                <div>
+                    <div class="metric-number text-4xl text-[#D35400]">12k</div>
+                    <div class="text-xs uppercase tracking-wider mt-1 text-gray-500">MT shipped</div>
+                </div>
+                <div>
+                    <div class="metric-number text-4xl text-[#D35400]">5</div>
+                    <div class="text-xs uppercase tracking-wider mt-1 text-gray-500">International certifications</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founding Story -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-16">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <div class="uppercase tracking-[2px] text-xs font-semibold text-[#D35400]">Who We Are</div>
+                <h2 class="section-header mt-2">A legacy built on quality and trust.</h2>
+                <p class="mt-5 text-gray-700 leading-relaxed text-[15px]">
+                    Founded in 2020 by a third-generation spice trader, Global Trade Commerce LLC brings together decades of traditional sourcing knowledge with modern quality-control systems. Our founder grew up working alongside family farms in Rajasthan and Tamil Nadu — learning firsthand that exceptional spices begin long before packaging.
+                </p>
+                <p class="mt-4 text-gray-700 leading-relaxed text-[15px]">
+                    Today, we operate as a premier B2B spice export and import company, connecting verified origin farms in India, Vietnam, Sri Lanka, and Madagascar with importers and distributors across 30+ countries — including the United States, European Union, Middle East, and Southeast Asia.
+                </p>
+                <p class="mt-4 text-gray-700 leading-relaxed text-[15px]">
+                    Every shipment we dispatch carries the weight of that legacy — tested, certified, and delivered with uncompromising standards.
+                </p>
+            </div>
+            <div class="bg-white p-1 rounded-3xl shadow-sm">
+                <img src="https://picsum.photos/id/1048/700/520" class="rounded-3xl w-full" alt="Spice farms at origin">
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-16">
+        <div class="text-center mb-10">
+            <div class="uppercase tracking-[2px] text-xs font-semibold text-[#D35400]">What Drives Us</div>
+            <h2 class="section-header mt-2">Mission & Core Values</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+            <div class="bg-white rounded-3xl p-8 border">
+                <div class="w-12 h-12 bg-[#FFF3EC] rounded-2xl flex items-center justify-center mb-5">
+                    <i class="fa-solid fa-bullseye text-[#D35400] text-xl"></i>
+                </div>
+                <h3 class="heading-font text-xl font-bold mb-3">Our Mission</h3>
+                <p class="text-gray-600 leading-relaxed text-[15px]">To be the most trusted bridge between origin spice farms and global importers — delivering consistent quality, complete transparency, and unmatched reliability at every step of the supply chain.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-8 border">
+                <div class="w-12 h-12 bg-[#F0F7E6] rounded-2xl flex items-center justify-center mb-5">
+                    <i class="fa-solid fa-eye text-[#6B8E23] text-xl"></i>
+                </div>
+                <h3 class="heading-font text-xl font-bold mb-3">Our Vision</h3>
+                <p class="text-gray-600 leading-relaxed text-[15px]">A global spice trade ecosystem where quality is never compromised, where farmers receive fair value, and where importers worldwide have a single dependable partner they can trust year after year.</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="value-card bg-white rounded-3xl p-6 border text-center">
+                <div class="w-10 h-10 bg-[#FFF3EC] rounded-2xl flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-shield-halved text-[#D35400]"></i>
+                </div>
+                <div class="heading-font text-sm font-bold">Quality First</div>
+                <div class="text-xs text-gray-500 mt-1 leading-relaxed">Lab-tested, certified, consistent across every batch</div>
+            </div>
+            <div class="value-card bg-white rounded-3xl p-6 border text-center">
+                <div class="w-10 h-10 bg-[#F0F7E6] rounded-2xl flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-magnifying-glass text-[#6B8E23]"></i>
+                </div>
+                <div class="heading-font text-sm font-bold">Transparency</div>
+                <div class="text-xs text-gray-500 mt-1 leading-relaxed">Farm origins, certificates, processes openly shared</div>
+            </div>
+            <div class="value-card bg-white rounded-3xl p-6 border text-center">
+                <div class="w-10 h-10 bg-[#FFF3EC] rounded-2xl flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-handshake text-[#D35400]"></i>
+                </div>
+                <div class="heading-font text-sm font-bold">Reliability</div>
+                <div class="text-xs text-gray-500 mt-1 leading-relaxed">98% on-time delivery record across all shipments</div>
+            </div>
+            <div class="value-card bg-white rounded-3xl p-6 border text-center">
+                <div class="w-10 h-10 bg-[#F0F7E6] rounded-2xl flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-leaf text-[#6B8E23]"></i>
+                </div>
+                <div class="heading-font text-sm font-bold">Sustainability</div>
+                <div class="text-xs text-gray-500 mt-1 leading-relaxed">Supporting ethical farming and fair trade practices</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-16">
+        <div class="bg-white rounded-3xl p-10 border">
+            <div class="text-center mb-8">
+                <div class="uppercase tracking-[2px] text-xs font-semibold text-[#D35400]">Verified Compliance</div>
+                <h2 class="section-header mt-2">Our Certifications</h2>
+                <p class="text-gray-500 text-sm mt-2">Independently audited and maintained across all product categories</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <div class="border rounded-2xl p-5 text-center hover:border-[#D35400] transition-colors">
+                    <i class="fa-solid fa-certificate text-[#D35400] text-2xl mb-3 block"></i>
+                    <div class="heading-font text-sm font-bold">ISO 22000</div>
+                    <div class="text-xs text-gray-500 mt-1">Food safety management</div>
+                </div>
+                <div class="border rounded-2xl p-5 text-center hover:border-[#6B8E23] transition-colors">
+                    <i class="fa-solid fa-flask text-[#6B8E23] text-2xl mb-3 block"></i>
+                    <div class="heading-font text-sm font-bold">HACCP</div>
+                    <div class="text-xs text-gray-500 mt-1">Hazard analysis certified</div>
+                </div>
+                <div class="border rounded-2xl p-5 text-center hover:border-[#6B8E23] transition-colors">
+                    <i class="fa-solid fa-leaf text-[#6B8E23] text-2xl mb-3 block"></i>
+                    <div class="heading-font text-sm font-bold">USDA Organic</div>
+                    <div class="text-xs text-gray-500 mt-1">Certified organic products</div>
+                </div>
+                <div class="border rounded-2xl p-5 text-center hover:border-[#D35400] transition-colors">
+                    <i class="fa-solid fa-building-flag text-[#D35400] text-2xl mb-3 block"></i>
+                    <div class="heading-font text-sm font-bold">FDA Registered</div>
+                    <div class="text-xs text-gray-500 mt-1">US food facility registered</div>
+                </div>
+                <div class="border rounded-2xl p-5 text-center hover:border-[#6B8E23] transition-colors">
+                    <i class="fa-solid fa-shield-check text-[#6B8E23] text-2xl mb-3 block"></i>
+                    <div class="heading-font text-sm font-bold">FSSAI</div>
+                    <div class="text-xs text-gray-500 mt-1">India food standards</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-16 pb-10">
+        <div class="text-center mb-10">
+            <div class="uppercase tracking-[2px] text-xs font-semibold text-[#D35400]">Our Journey</div>
+            <h2 class="section-header mt-2">Key Milestones</h2>
+        </div>
+        <div class="relative max-w-2xl mx-auto">
+            <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#D35400] to-[#6B8E23]"></div>
+            <div class="space-y-5">
+                <div class="flex gap-x-6 items-start pl-10 relative">
+                    <div class="absolute left-[9px] top-1.5 w-3.5 h-3.5 rounded-full bg-[#D35400] border-2 border-white shadow"></div>
+                    <div class="bg-white rounded-2xl p-5 border flex-1">
+                        <div class="heading-font text-xs text-[#D35400] font-bold mb-1">2020</div>
+                        <div class="font-semibold">Company Founded</div>
+                        <div class="text-sm text-gray-500 mt-1">Incorporated in Chicago, IL with first farm partnerships in Rajasthan, India</div>
+                    </div>
+                </div>
+                <div class="flex gap-x-6 items-start pl-10 relative">
+                    <div class="absolute left-[9px] top-1.5 w-3.5 h-3.5 rounded-full bg-[#D35400] border-2 border-white shadow"></div>
+                    <div class="bg-white rounded-2xl p-5 border flex-1">
+                        <div class="heading-font text-xs text-[#D35400] font-bold mb-1">2021</div>
+                        <div class="font-semibold">First EU Shipment</div>
+                        <div class="text-sm text-gray-500 mt-1">Delivered 8 MT organic turmeric to Rotterdam — 100% customs clearance on first attempt</div>
+                    </div>
+                </div>
+                <div class="flex gap-x-6 items-start pl-10 relative">
+                    <div class="absolute left-[9px] top-1.5 w-3.5 h-3.5 rounded-full bg-[#6B8E23] border-2 border-white shadow"></div>
+                    <div class="bg-white rounded-2xl p-5 border flex-1">
+                        <div class="heading-font text-xs text-[#6B8E23] font-bold mb-1">2022</div>
+                        <div class="font-semibold">ISO 22000 & HACCP Certified</div>
+                        <div class="text-sm text-gray-500 mt-1">Completed rigorous third-party food safety audits and achieved international certifications</div>
+                    </div>
+                </div>
+                <div class="flex gap-x-6 items-start pl-10 relative">
+                    <div class="absolute left-[9px] top-1.5 w-3.5 h-3.5 rounded-full bg-[#6B8E23] border-2 border-white shadow"></div>
+                    <div class="bg-white rounded-2xl p-5 border flex-1">
+                        <div class="heading-font text-xs text-[#6B8E23] font-bold mb-1">2023</div>
+                        <div class="font-semibold">Expanded to 30+ Countries</div>
+                        <div class="text-sm text-gray-500 mt-1">Grew distribution network into Middle East, Southeast Asia, and Latin America</div>
+                    </div>
+                </div>
+                <div class="flex gap-x-6 items-start pl-10 relative">
+                    <div class="absolute left-[9px] top-1.5 w-3.5 h-3.5 rounded-full bg-[#D35400] border-2 border-white shadow"></div>
+                    <div class="bg-white rounded-2xl p-5 border flex-1">
+                        <div class="heading-font text-xs text-[#D35400] font-bold mb-1">2024–2025</div>
+                        <div class="font-semibold">Sustainable Sourcing Program</div>
+                        <div class="text-sm text-gray-500 mt-1">Launched fair-trade partnerships with 12 farm cooperatives, supporting 500+ farmers directly</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="max-w-screen-xl mx-auto px-6 py-16">
+        <div class="bg-gradient-to-r from-[#D35400] to-[#6B8E23] rounded-3xl p-10 text-center text-white">
+            <h2 class="heading-font text-3xl font-bold">Ready to source premium spices?</h2>
+            <p class="mt-3 opacity-90">Our trade specialists respond within 24 hours with a tailored quote.</p>
+            <div class="flex justify-center gap-4 mt-7 flex-wrap">
+                <a href="contact.html" class="px-8 py-3.5 bg-white text-gray-900 font-semibold rounded-2xl hover:bg-gray-100 transition-colors shadow-lg">Contact Us</a>
+                <a href="index.html#products" class="px-8 py-3.5 border border-white/70 text-white font-semibold rounded-2xl hover:bg-white/10 transition-colors">View Catalog</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t">
+        <div class="max-w-screen-xl mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-y-4">
+                <a href="index.html" class="flex items-center gap-x-3">
+                    <div class="w-8 h-8 bg-[#D35400] rounded-lg flex items-center justify-center">
+                        <i class="fa-solid fa-globe text-white text-sm"></i>
+                    </div>
+                    <span class="heading-font text-sm font-bold text-gray-800">Global Trade Commerce LLC</span>
+                </a>
+                <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-gray-500">
+                    <a href="about.html" class="text-[#D35400] font-semibold">About Us</a>
+                    <a href="contact.html" class="hover:text-[#D35400] transition-colors">Contact Us</a>
+                    <a href="privacy.html" class="hover:text-[#D35400] transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-[#D35400] transition-colors">Terms &amp; Conditions</a>
+                </div>
+                <div class="text-xs text-gray-400">© 2025 Global Trade Commerce LLC. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

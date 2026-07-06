@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Global Trade Commerce LLC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Merriweather:wght@400;700&display=swap');
+        :root { --saffron: #D35400; --olive: #6B8E23; }
+        body { font-family: 'Merriweather', serif; background-color: #F5F5DC; }
+        .heading-font { font-family: 'Montserrat', sans-serif; font-weight: 600; }
+        .nav-link { transition: color 0.2s ease; }
+        .nav-link:hover { color: #D35400; }
+        .nav-active { color: #D35400; font-weight: 600; }
+        .section-header { font-size: 2.25rem; line-height: 2.5rem; font-weight: 700; color: #1F2937; }
+    </style>
+</head>
+<body class="bg-[#F5F5DC] text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="px-6 py-4 flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-x-3">
+                    <div class="w-11 h-11 bg-[#D35400] rounded-xl flex items-center justify-center">
+                        <i class="fa-solid fa-globe text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="heading-font text-2xl font-bold tracking-tighter">Global Trade</span>
+                        <span class="heading-font text-xl text-[#6B8E23]">Commerce</span>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center gap-x-8 text-sm">
+                    <a href="index.html" class="nav-link font-medium">Home</a>
+                    <a href="about.html" class="nav-link font-medium">About</a>
+                    <a href="index.html#products" class="nav-link font-medium">Products</a>
+                    <a href="index.html#process" class="nav-link font-medium">Process</a>
+                    <a href="index.html#quality" class="nav-link font-medium">Quality</a>
+                    <a href="index.html#global" class="nav-link font-medium">Global Reach</a>
+                    <a href="contact.html" class="nav-link nav-active font-medium">Contact</a>
+                </div>
+                <button class="md:hidden w-10 h-10 flex items-center justify-center text-gray-700">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-10">
+        <div class="relative bg-gradient-to-r from-[#6B8E23] to-[#D35400] rounded-3xl overflow-hidden px-10 py-14">
+            <div class="relative z-10 max-w-xl">
+                <div class="inline-flex items-center gap-x-2 bg-white/20 backdrop-blur-sm px-4 py-1.5 rounded-3xl mb-5">
+                    <i class="fa-solid fa-clock text-white text-xs"></i>
+                    <span class="text-white text-xs font-semibold">We respond within 24 hours</span>
+                </div>
+                <h1 class="heading-font text-5xl font-bold text-white leading-tight">Get in Touch</h1>
+                <p class="text-white/90 mt-3 text-lg">Ready to source premium spices? Let's start a conversation.</p>
+            </div>
+            <div class="absolute right-10 top-1/2 -translate-y-1/2 opacity-10 text-white" style="font-size:120px;">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="bg-white rounded-3xl p-7 border hover:border-[#D35400] transition-colors">
+                <div class="w-11 h-11 bg-[#FFF3EC] rounded-2xl flex items-center justify-center mb-4">
+                    <i class="fa-brands fa-whatsapp text-[#D35400] text-2xl"></i>
+                </div>
+                <div class="heading-font text-sm font-bold mb-1">WhatsApp / Phone</div>
+                <div class="text-lg font-semibold">+1 (312) 555-0182</div>
+                <div class="text-xs text-gray-500 mt-1">Monday–Friday, 9 AM–6 PM CST</div>
+                <a href="https://wa.me/13125550182" target="_blank"
+                   class="mt-4 inline-flex items-center gap-x-2 text-xs text-[#D35400] font-semibold hover:underline">
+                    Start WhatsApp Chat <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                </a>
+            </div>
+            <div class="bg-white rounded-3xl p-7 border hover:border-[#D35400] transition-colors">
+                <div class="w-11 h-11 bg-[#FFF3EC] rounded-2xl flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-envelope text-[#D35400] text-xl"></i>
+                </div>
+                <div class="heading-font text-sm font-bold mb-1">Email</div>
+                <div class="text-base font-semibold">info@globaltradecommerce.com</div>
+                <div class="text-xs text-gray-500 mt-1">Response within 24 hours</div>
+                <a href="mailto:info@globaltradecommerce.com"
+                   class="mt-4 inline-flex items-center gap-x-2 text-xs text-[#D35400] font-semibold hover:underline">
+                    Send an Email <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                </a>
+            </div>
+            <div class="bg-white rounded-3xl p-7 border hover:border-[#6B8E23] transition-colors">
+                <div class="w-11 h-11 bg-[#F0F7E6] rounded-2xl flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-location-dot text-[#6B8E23] text-xl"></i>
+                </div>
+                <div class="heading-font text-sm font-bold mb-1">Headquarters</div>
+                <div class="text-base font-semibold">Chicago, Illinois</div>
+                <div class="text-xs text-gray-500 mt-1">United States of America</div>
+                <div class="mt-3 text-xs text-gray-400 leading-relaxed">
+                    Origin offices in New Delhi &amp; Ho Chi Minh City
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="max-w-screen-xl mx-auto px-6 pt-8 pb-16">
+        <div class="bg-white rounded-3xl p-10 border">
+            <div class="grid md:grid-cols-12 gap-10">
+                <!-- Left info -->
+                <div class="md:col-span-4">
+                    <h2 class="section-header">Submit an Inquiry</h2>
+                    <p class="mt-3 text-gray-600 text-[15px] leading-relaxed">
+                        Fill out the form and one of our trade specialists will respond within 24 hours with product availability, pricing, and logistics options.
+                    </p>
+                    <div class="mt-8 space-y-5">
+                        <div class="flex items-start gap-x-3">
+                            <div class="w-8 h-8 bg-[#FFF3EC] rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-[#D35400] text-xs"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold">Custom Quotes</div>
+                                <div class="text-xs text-gray-500 mt-0.5">Tailored pricing based on your volume and packaging needs</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-x-3">
+                            <div class="w-8 h-8 bg-[#FFF3EC] rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-[#D35400] text-xs"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold">Sample Requests</div>
+                                <div class="text-xs text-gray-500 mt-0.5">Pre-shipment samples available for quality verification</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-x-3">
+                            <div class="w-8 h-8 bg-[#FFF3EC] rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-[#D35400] text-xs"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold">Full Documentation</div>
+                                <div class="text-xs text-gray-500 mt-0.5">COA, phytosanitary &amp; certification docs with every order</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-x-3">
+                            <div class="w-8 h-8 bg-[#F0F7E6] rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-[#6B8E23] text-xs"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold">Flexible Logistics</div>
+                                <div class="text-xs text-gray-500 mt-0.5">Sea &amp; air freight with FOB, CIF, and DDP terms available</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right form -->
+                <div class="md:col-span-8">
+                    <form onsubmit="handleSubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-semibold">Full Name *</label>
+                                <input type="text" placeholder="John Smith"
+                                    class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-[#D35400]/30" required>
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold">Company Name *</label>
+                                <input type="text" placeholder="Acme Imports Ltd."
+                                    class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-[#D35400]/30" required>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-semibold">Email Address *</label>
+                                <input type="email" placeholder="you@company.com"
+                                    class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-[#D35400]/30" required>
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold">Phone / WhatsApp *</label>
+                                <input type="tel" placeholder="+1 (312) 000-0000"
+                                    class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-[#D35400]/30" required>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-semibold">Country</label>
+                                <input type="text" placeholder="United States"
+                                    class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-[#D35400]/30">
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold">Inquiry Type</label>
+                                <select class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-[#D35400]/30">
+                                    <option>Request Quote</option>
+                                    <option>Request Sample</option>
+                                    <option>Become a Supplier</option>
+                                    <option>Government / Tender</option>
+                                    <option>Partnership Inquiry</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="text-xs font-semibold">Products of Interest</label>
+                            <input type="text" placeholder="e.g. Cumin Seeds, Turmeric Powder, Black Pepper"
+                                class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-[#D35400]/30">
+                        </div>
+                        <div>
+                            <label class="text-xs font-semibold">Message / Requirements</label>
+                            <textarea rows="4" placeholder="Describe your requirements — quantity, packaging, destination port, target timeline..."
+                                class="mt-1 w-full border px-4 py-3 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-[#D35400]/30 resize-none"></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn"
+                            class="w-full bg-[#D35400] hover:bg-[#B94C00] transition-colors text-white py-3.5 font-semibold rounded-2xl text-sm">
+                            Submit Inquiry
+                        </button>
+                        <div id="success-msg" class="hidden px-5 py-4 bg-green-50 border border-green-200 text-sm text-green-700 rounded-2xl text-center">
+                            ✓ Thank you! Our trade specialist will contact you within 24 hours.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t">
+        <div class="max-w-screen-xl mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-y-4">
+                <a href="index.html" class="flex items-center gap-x-3">
+                    <div class="w-8 h-8 bg-[#D35400] rounded-lg flex items-center justify-center">
+                        <i class="fa-solid fa-globe text-white text-sm"></i>
+                    </div>
+                    <span class="heading-font text-sm font-bold text-gray-800">Global Trade Commerce LLC</span>
+                </a>
+                <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-gray-500">
+                    <a href="about.html" class="hover:text-[#D35400] transition-colors">About Us</a>
+                    <a href="contact.html" class="text-[#D35400] font-semibold">Contact Us</a>
+                    <a href="privacy.html" class="hover:text-[#D35400] transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-[#D35400] transition-colors">Terms &amp; Conditions</a>
+                </div>
+                <div class="text-xs text-gray-400">© 2025 Global Trade Commerce LLC. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submit-btn');
+            btn.textContent = 'Submitting...';
+            btn.disabled = true;
+            setTimeout(() => {
+                btn.textContent = 'Submit Inquiry';
+                btn.disabled = false;
+                document.getElementById('success-msg').classList.remove('hidden');
+                e.target.reset();
+                setTimeout(() => document.getElementById('success-msg').classList.add('hidden'), 6000);
+            }, 1800);
+        }
+    </script>
+
+</body>
+</html>
